@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MB Google Pay Demo</string>
+    <string name="demo_warning">Bản mock: không gọi Google Wallet API thật (không cần Google Play Services), chỉ mô phỏng token để test luồng backend. Không trừ tiền thật. Không phải ứng dụng chính thức của MB Bank.</string>
+    <string name="amount_hint">Số tiền VND, ví dụ 10000</string>
+    <string name="order_hint">Mã đơn hàng</string>
+    <string name="checking_google_pay">Sẵn sàng gửi token mock tới backend.</string>
+    <string name="pay_button_label">Thanh toán (mock token)</string>
+</resources>
